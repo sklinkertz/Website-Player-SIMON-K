@@ -1,4 +1,4 @@
-# CheesyPlayer
+# Website Player SIMON K
 
 Eigener, schlanker HTML5-Videoplayer als Vimeo-Ersatz für Pitch-Seiten.
 
